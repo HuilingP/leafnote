@@ -1,0 +1,1 @@
+{"name":"leafnote-local","interface":{"displayName":"叶间本地插件"},"plugins":[{"name":"leafnote","source":{"source":"local","path":"./"},"policy":{"installation":"AVAILABLE","authentication":"ON_INSTALL"},"category":"Productivity"}]}

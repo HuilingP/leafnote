@@ -1,0 +1,1 @@
+{"name":"leafnote","version":"0.3.0","description":"本地绿叶手帐","skills":"./skills/","onboardingSkill":"./skills/open-leafnote/SKILL.md","interface":{"displayName":"叶间 · Leafnote","shortDescription":"打开本子，继续思考","category":"Productivity"}}

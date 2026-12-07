@@ -1,0 +1,1 @@
+{"$schema":"https://agent-plugins.org/schemas/1.0.0/plugin.schema.json","name":"leafnote","version":"0.3.0","description":"叶间：本地持久化的绿叶手帐，按日回看书写，可选 Codex 整理。","extensions":{"com.openai":{"onboardingSkill":"./skills/open-leafnote/SKILL.md","interface":{"displayName":"叶间 · Leafnote","shortDescription":"打开本子，继续思考","category":"Productivity","defaultPrompt":["打开叶间","设置我的叶间手帐"]}}}}
